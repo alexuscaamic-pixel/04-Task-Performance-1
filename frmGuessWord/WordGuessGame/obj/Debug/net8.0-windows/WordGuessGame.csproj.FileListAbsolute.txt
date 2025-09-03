@@ -1,0 +1,16 @@
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\bin\Debug\net8.0-windows\WordGuessGame.exe
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\bin\Debug\net8.0-windows\WordGuessGame.deps.json
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\bin\Debug\net8.0-windows\WordGuessGame.runtimeconfig.json
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\bin\Debug\net8.0-windows\WordGuessGame.dll
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\bin\Debug\net8.0-windows\WordGuessGame.pdb
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.frmGuessWord.resources
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.csproj.GenerateResource.cache
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.AssemblyInfoInputs.cache
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.AssemblyInfo.cs
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.csproj.CoreCompileInputs.cache
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.dll
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\refint\WordGuessGame.dll
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.pdb
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\WordGuessGame.genruntimeconfig.cache
+C:\Users\Alexus\source\repos\frmGuessWord\WordGuessGame\obj\Debug\net8.0-windows\ref\WordGuessGame.dll
